@@ -1,0 +1,3720 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<queries>
+   
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="IN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<emissionsQueryBuilder title="nonCO2 emissions by tech">
+                <axis1 name="GHG">GHG</axis1>
+                <axis2 name="Year">emissions</axis2>
+                <xPath buildList="true" dataName="emissions" group="false" sumAll="false">*[@type = 'sector']/*[@type = 'subsector']/*[@type = 'technology']/
+            *[@type = 'GHG']/emissions/node()</xPath>
+                <comments/>
+            </emissionsQueryBuilder>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<emissionsQueryBuilder title="nonCO2 emissions by subsector">
+                <axis1 name="GHG">GHG</axis1>
+                <axis2 name="Year">emissions</axis2>
+                <xPath buildList="true" dataName="emissions" group="false" sumAll="false">*[@type = 'sector']/*[@type = 'subsector']//
+            *[@type = 'GHG']/emissions/node()</xPath>
+                <comments/>
+            </emissionsQueryBuilder>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<query title="LUC emissions by LUT">
+                <axis1 name="LandLeaf">LandLeaf</axis1>
+                <axis2 name="Year">land-use-change-emission[@year]</axis2>
+                <xPath buildList="true" dataName="land-use-change-emission" group="false" sumAll="false">/LandNode[@name='root' or @type='LandNode' (:collapse:)]//
+                land-use-change-emission[@year&gt;1970]/text()</xPath>
+                <comments/>
+            </query>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<gdpQueryBuilder title="GDP MER by region">
+            <axis1 name="region">region</axis1>
+            <axis2 name="Year">gdp-mer</axis2>
+            <xPath buildList="true" dataName="gdp-mer" group="false" sumAll="false">GDP/gdp-mer/text()</xPath>
+            <comments/>
+</gdpQueryBuilder>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="building floorspace">
+                    <axis1 name="building">gcam-consumer[@name]</axis1>
+                    <axis2 name="Year">floorspace[@year]</axis2>
+                    <xPath buildList="true" dataName="floorspace" group="false" sumAll="false">gcam-consumer//floorspace/node()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<emissionsQueryBuilder title="CO2 sequestration by tech">
+                <axis1 name="subsector">subsector</axis1>
+                <axis2 name="Year">emissions-sequestered</axis2>
+                <xPath buildList="true" dataName="emissions" group="false" sumAll="false">*[@type = 'sector' ]/*[@type='subsector']/*[@type='technology']//
+            CO2/emissions-sequestered/node()</xPath>
+                <comments/>
+            </emissionsQueryBuilder>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="primary energy consumption by region (direct equivalent)">
+                <axis1 name="fuel">input[@name]</axis1>
+                <axis2 name="Year">demand-physical[@vintage]</axis2>
+                <xPath buildList="true" dataName="input" group="false" sumAll="false"><![CDATA[
+                     
+			 	 	 declare function local:append-heirarchy($parent as node(), $append as node()) as node() {
+			 	 		 let $scn := $parent/ancestor::scenario,
+			 			   	  $rgn := $parent/ancestor::region
+			 			   return
+			 			   	  document { element scenario {
+			 			 	  					$scn/@*,
+			 			 						element region {
+			 			 							$rgn/@*,
+			 			 							$append
+			 			 						}
+			 			 	  				}
+			 				}
+			 	 	 };  
+			 	 	 declare function local:get-primary-renewable($outputs as node()*) as node()* {
+			 	 	 unordered { 	
+			 	 	 for $output in $outputs 
+			 	 	 let $new_output :=  
+			 	 	 element input {
+			 	 		 attribute type {'input'},
+			 	 		 attribute name {$output/parent::*/following-sibling::keyword/@primary-renewable},
+			 	 		 element demand-physical {
+			 	 			 attribute vintage {$output/@vintage},
+			 	 			 attribute unit {$output/@unit},
+			 	 			 text { $output }
+			 	 		 }
+			 	 	 },
+			 	 	 $new_root := local:append-heirarchy($output/parent::*/parent::*, $new_output)
+			 	 	 return $new_root//text()
+			 	 	 } 
+			 	 	 };
+			 	 	 declare function local:run-primary-energy($scenarios as xs:string*, $regions as xs:string*, $collection as xs:string) as node()* { 	
+			 	 	 let $regionsG := if(not($regions[1] = 'Global'))
+			 	 	 		  then $regions
+			 	 	 		  else distinct-values(collection($collection)/scenario/world/*[@type='region']/@name)
+			 	 	 return
+			 	 	 for $scenario in $scenarios, 	    
+			 	 	 $region in $regionsG 	
+			 	 	 let $scenario_split := tokenize($scenario, ' '), 	    
+                     $scenario_name := string-join($scenario_split[position() < last()], ' '),
+			 	 	 $scenario_date := $scenario_split[last()],
+			 	 	 $currTree := collection($collection)/scenario[@name = $scenario_name and @date = $scenario_date]/world/*[@type = 'region' and @name=$region]
+			 	 	 return (: get renewables from electricity :)
+					 	 	 	local:get-primary-renewable($currTree/*[@type='sector' (: collapse :) and (@name='electricity' or @name='base load generation' or @name='intermediate generation' or @name='subpeak generation' or @name='peak generation' or @name='elect_td_bld' or starts-with(@name,'elec_'))]//keyword[fn:exists(@primary-renewable)]/preceding-sibling::output-primary/physical-output)
+					 		 	| (: get renewables from H2ProdCS :)
+					 	 	 	local:get-primary-renewable($currTree/supplysector[@name='H2 central production'](: /*[@type='subsector' (: collapse :) and fn:not(@name='electrolysis')] :)//keyword[fn:exists(@primary-renewable)]/preceding-sibling::output-primary/physical-output)
+					 	 	 	| (: get renewables from H2ProdDist :)
+					 	 	 	local:get-primary-renewable($currTree/supplysector[@name='H2 forecourt production'](: /*[@type='subsector' (: collapse :) and fn:not(@name='electrolysis')] :)//keyword[fn:exists(@primary-renewable)]/preceding-sibling::output-primary/physical-output)
+					 	 	 	| (: get the primaries :)
+	 	 						$currTree//keyword[fn:exists(@primary-consumption)]/preceding-sibling::input-energy/demand-physical/text()
+                                | (: get traditional biomass :)
+							    $currTree//*[@type='input' and @name='traditional biomass']/demand-physical/node()
+			 	 	 	
+	 	 }; 
+            	 local:run-primary-energy((:scenarios:), (:regions:), (:collection:))
+                 
+            
+                ]]></xPath>
+                <comments/>
+                <labelRewriteList append-values="false">
+                    <level name="input">
+                        <rewrite from="exotic-elect" to="j breakthrough"/>
+                        <rewrite from="water_td_pri_C" to=""/>
+                        <rewrite from="wind-H2" to="g wind"/>
+                        <rewrite from="biomass" to="d biomass"/>
+                        <rewrite from="traditional biomass" to="j traditional biomass"/>
+                        <rewrite from="crude oil" to="a oil"/>
+                        <rewrite from="nuclear-elect" to="e nuclear"/>
+                        <rewrite from="solar-H2" to="h solar"/>
+                        <rewrite from="regional natural gas" to=""/>
+                        <rewrite from="traded unconventional oil" to="a oil"/>
+                        <rewrite from="geothermal-elect" to="i geothermal"/>
+                        <rewrite from="natural gas" to="b natural gas"/>
+                        <rewrite from="hydro-elect" to="f hydro"/>
+                        <rewrite from="solar-elect" to="h solar"/>
+                        <rewrite from="seawater" to=""/>
+                        <rewrite from="coal" to="c coal"/>
+                        <rewrite from="elect_td_ind" to=""/>
+                        <rewrite from="wind-elect" to="g wind"/>
+                        <rewrite from="water_td_pri_W" to=""/>
+                        <rewrite from="total biomass" to="d biomass"/>
+                        <rewrite from="nuclear-H2" to="e nuclear"/>
+                        <rewrite from="k new" to="k new"/>
+                    </level>
+                </labelRewriteList>
+            </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="refined liquids production by tech">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">physical-output[@vintage]</axis2>
+                    <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and contains(@name,'refining')]/*[@type='subsector']/
+               *[@type='technology']/output-primary[@type='output']/physical-output/node()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="final energy consumption by sector and fuel">
+                    <axis1 name="input">input</axis1>
+                    <axis2 name="Year">demand-physical[@vintage]</axis2>
+                    <xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' and ((@name='building' or @name='industry' or @name='transportation') or
+            (exists(child::keyword/@final-energy)))]//*[@type='input' and
+            not(@name='limestone' or @name='process heat cement' or @name='industrial energy use' or
+                @name='industrial feedstocks' or @name='renewable' or contains(@name, 'trn_') or @name='oil-credits')]/
+            demand-physical[@unit='EJ']/node()</xPath>
+                    <comments/>
+                    <labelRewriteList append-values="false">
+                        <level name="input">
+                            <rewrite from="elect_td_bld" to="electricity"/>
+                            <rewrite from="regional coal" to="coal"/>
+                            <rewrite from="H2 industrial" to="hydrogen"/>
+                            <rewrite from="refined liquids enduse" to="refined liquids"/>
+                            <rewrite from="elect_td_trn" to="electricity"/>
+                            <rewrite from="delivered coal" to="coal"/>
+                            <rewrite from="delivered gas" to="gas"/>
+                            <rewrite from="wholesale gas" to="gas"/>
+                            <rewrite from="H2 wholesale dispensing" to="hydrogen"/>
+                            <rewrite from="H2 retail dispensing" to="hydrogen"/>
+                            <rewrite from="regional biomass" to="biomass"/>
+                            <rewrite from="H2 retail delivery" to="hydrogen"/>
+                            <rewrite from="elect_td_ind" to="electricity"/>
+                            <rewrite from="delivered biomass" to="biomass"/>
+                            <rewrite from="refined liquids industrial" to="refined liquids"/>
+                            <rewrite from="H2 wholesale delivery" to="hydrogen"/>
+                        </level>
+                    </labelRewriteList>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="transport service output by mode">
+                    <axis1 name="mode">subsector</axis1>
+                    <axis2 name="Year">physical-output[@vintage]</axis2>
+                    <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and (@name='transportation' or (exists(child::keyword[@final-energy='transportation'])))]/
+               *[@type='subsector']//*[@type='output' (:collapse:) and not(@name='CAFEcredit')]/
+               physical-output/node()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="prices by sector">
+                <axis1 name="sector">sector</axis1>
+                <axis2 name="Year">cost</axis2>
+                <xPath buildList="true" dataName="Price" group="false" sumAll="false">*[@type = 'sector']/cost/text()</xPath>
+                <comments/>
+            </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="elec consumption by demand sector">
+                    <axis1 name="sector">sector</axis1>
+                    <axis2 name="Year">demand-physical[@vintage]</axis2>
+                    <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector']//*[@type='input' and (@name='elect_td_bld' or
+               @name='elect_td_ind' or @name='elect_td_trn')]/
+               demand-physical/node()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="building final energy by tech and vintage">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">demand-physical[@vintage]</axis2>
+                    <xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' and (@name='building' or (exists(child::keyword[@final-energy='building'])))]/
+               *[@type='subsector']/*[@type='technology']/*[@type='input']/
+               demand-physical/node()</xPath>
+                    <comments/>
+                    <showAttribute attribute-name="year" level="technology"/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="building final energy by fuel">
+                    <axis1 name="input">input</axis1>
+                    <axis2 name="Year">demand-physical[@vintage]</axis2>
+                    <xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' (:collapse:) and (@name='building' or (exists(child::keyword[@final-energy='building'])))]//
+               *[@type='input']/demand-physical/node()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="transport service output by tech and vintage">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">physical-output[@vintage]</axis2>
+                    <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and (@name='transportation' or (exists(child::keyword[@final-energy='transportation'])))]/
+               *[@type='subsector']/*[@type='technology']/*[@type='output' (:collapse:) and not (@name='CAFEcredit')]/
+               physical-output/node()</xPath>
+                    <comments/>
+                    <showAttribute attribute-name="year" level="technology"/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="industry final energy by fuel">
+                        <axis1 name="input">input</axis1>
+                        <axis2 name="Year">demand-physical[@vintage]</axis2>
+                        <xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' (:collapse:) and (@name='industry' or (exists(child::keyword[@final-energy='industry'])))]//
+               *[@type='input' and (@name='delivered biomass' or @name='delivered coal' or
+               @name='H2 wholesale delivery' or @name='H2 wholesale dispensing' or @name='H2 industrial' or
+               @name='elect_td_ind' or @name='wholesale gas' or
+               @name='refined liquids industrial')]/demand-physical/node()</xPath>
+                        <comments/>
+                    </supplyDemandQuery>
+</aQuery>
+
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<supplyDemandQuery title="elec gen by gen tech and cooling tech (no cogen)">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">physical-output[@vintage]</axis2>
+                    <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and (@name='electricity' or 
+                        @name='base load generation' or @name='intermediate generation' or @name='subpeak generation' or @name='peak generation' or 
+                        @name='elect_td_bld')]//
+                        *[@type='subsector']//*[@type='technology' and not (@name='electricity' or @name='elect_td_bld')]/
+                        *[@type='output' (:collapse:) and (@name='electricity' or @name='base load generation' or @name='intermediate generation' or 
+                        @name='subpeak generation' or @name='peak generation' or @name='elect_td_bld')]/
+                        physical-output/node()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<supplyDemandQuery title="elec gen by gen tech (cogen only)">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">physical-output[@vintage]</axis2>
+                    <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' (:collapse:) and (@name='other industrial energy use')]/
+                        *[@type='subsector']/*[@type='technology' and not (@name='electricity' or @name='elect_td_bld')]/
+                        *[@type='output' (:collapse:) and (@name='electricity')]/
+                        physical-output/node()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="transport final energy by mode and fuel">
+                    <axis1 name="mode">subsector</axis1>
+                    <axis2 name="Year">demand-physical[@vintage]</axis2>
+                    <xPath buildList="true" dataName="input" group="false" sumAll="false">*[@type='sector' and (@name='transportation' or (exists(child::keyword[@final-energy='transportation'])))]/
+               *[@type='subsector']//*[@type='input' and not (@name='renewable')]/
+               demand-physical[@unit='EJ']/node()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<emissionsQueryBuilder title="nonCO2 emissions by resource production">
+                <axis1 name="GHG">GHG</axis1>
+                <axis2 name="Year">emissions</axis2>
+                <xPath buildList="true" dataName="emissions" group="false" sumAll="false">*[@type = 'resource']//*[@type = 'GHG']/emissions/node()</xPath>
+                <comments/>
+            </emissionsQueryBuilder>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="final energy prices">
+                    <axis1 name="fuel">sector</axis1>
+                    <axis2 name="Year">cost</axis2>
+                    <xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='wholesale gas' or @name='delivered gas' or
+            @name='delivered coal' or @name='delivered biomass' or @name='traditional biomass' or
+            @name='elect_td_ind' or @name='elect_td_bld' or @name='elect_td_trn' or
+            @name='H2 wholesale dispensing' or @name='H2 wholesale delivery' or @name='H2 retail dispensing' or @name='H2 retail delivery' or
+            @name='refined liquids industrial' or @name='refined liquids enduse')]/
+            cost/text()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+	<supplyDemandQuery title="transport service output by tech">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">physical-output[@vintage]</axis2>
+                    <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and (@name='transportation' or (exists(child::keyword[@final-energy='transportation'])))]/
+               *[@type='subsector']/*[@type='technology']/*[@type='output' (:collapse:) and not (@name='CAFEcredit')]/
+               physical-output/node()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+				  <supplyDemandQuery title="costs of transport techs">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">cost</axis2>
+                    <xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='transportation' or (exists(child::keyword[@final-energy='transportation'])))]/
+               *[@type='subsector' ]/*[@type='technology']/cost/text()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+				<supplyDemandQuery title="energy costs of transport techs">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">energy-cost</axis2>
+                    <xPath buildList="true" dataName="energy-cost" group="false" sumAll="false">*[@type='sector' and (@name='transportation' or (exists(child::keyword[@final-energy='transportation'])))]/
+               *[@type='subsector' ]/*[@type='technology']/energy-cost/text()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+				<supplyDemandQuery title="ghg costs of transport techs">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">ghg-cost</axis2>
+                    <xPath buildList="true" dataName="ghg-cost" group="false" sumAll="false">*[@type='sector' and (@name='transportation' or (exists(child::keyword[@final-energy='transportation'])))]/
+               *[@type='subsector' ]/*[@type='technology']/ghg-cost/text()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+				 <supplyDemandQuery title="building service output by tech">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">physical-output[@vintage]</axis2>
+                    <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and (@name='building' or (exists(child::keyword[@final-energy='building'])))]/
+               *[@type='subsector']/*[@type='technology']/
+               output-primary[@type='output' (:collapse:)]/
+               physical-output/node()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+                <supplyDemandQuery title="building service output by tech and vintage">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">physical-output[@vintage]</axis2>
+                    <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and (@name='building' or (exists(child::keyword[@final-energy='building'])))]//
+               *[@type='subsector']/*[@type='technology']/output-primary[@type='output']/
+               physical-output/node()</xPath>
+                    <comments/>
+                    <showAttribute attribute-name="year" level="technology"/>
+                </supplyDemandQuery>
+</aQuery>
+
+
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+	            <supplyDemandQuery title="building service cost by tech">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">cost</axis2>
+                    <xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='building' or (exists(child::keyword[@final-energy='building'])))]/
+               *[@type='subsector']/*[@type='technology']/cost/text() </xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+ 	            <supplyDemandQuery title="building service energy cost by tech">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">energy-cost</axis2>
+                    <xPath buildList="true" dataName="energy-cost" group="false" sumAll="false">*[@type='sector' and (@name='building' or (exists(child::keyword[@final-energy='building'])))]/
+               *[@type='subsector']/*[@type='technology']/energy-cost/text() </xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+ 	            <supplyDemandQuery title="building service ghg cost by tech">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">ghg-cost</axis2>
+                    <xPath buildList="true" dataName="ghg-cost" group="false" sumAll="false">*[@type='sector' and (@name='building' or (exists(child::keyword[@final-energy='building'])))]/
+               *[@type='subsector']/*[@type='technology']/ghg-cost/text() </xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+<supplyDemandQuery title="industry primary output by tech and vintage">
+                        <axis1 name="technology">technology</axis1>
+                        <axis2 name="Year">physical-output[@vintage]</axis2>
+                        <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and (@name='cement' or @name='other industrial energy use' or @name='process heat cement')]/
+             			  *[@type='subsector' and not(@name='Imports')]/*[@type='technology']/
+             			  *[@type='output']/physical-output/node()</xPath>
+                        <comments/>
+                        <showAttribute attribute-name="year" level="technology"/>
+                    </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+ 	            <supplyDemandQuery title="building service ghg cost by tech">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">ghg-cost</axis2>
+                    <xPath buildList="true" dataName="ghg-cost" group="false" sumAll="false">*[@type='sector' and (@name='building' or (exists(child::keyword[@final-energy='building'])))]/
+               *[@type='subsector']/*[@type='technology']/ghg-cost/text() </xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+				  <supplyDemandQuery title="industry primary output by technology">
+                        <axis1 name="sector">technology</axis1>
+                        <axis2 name="Year">physical-output[@vintage]</axis2>
+                        <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and (@name='industry' or (exists(child::keyword[@final-energy='industry'])))]//
+               *[@type='subsector']/*[@type='technology']/
+               output-primary[@type='output' (:collapse:)]/
+               physical-output/node()</xPath>
+                        <comments/>
+                    </supplyDemandQuery>
+</aQuery>
+
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+			 <supplyDemandQuery title="industry cost by technology">
+                        <axis1 name="sector">technology</axis1>
+                        <axis2 name="Year">cost</axis2>
+                        <xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='industry' or (exists(child::keyword[@final-energy='industry'])))]//
+               *[@type='subsector']/*[@type='technology']/cost/text()</xPath>
+                        <comments/>
+                    </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+ 			 <supplyDemandQuery title="industry energy cost by technology">
+                        <axis1 name="sector">technology</axis1>
+                        <axis2 name="Year">energy-cost</axis2>
+                        <xPath buildList="true" dataName="energy-cost" group="false" sumAll="false">*[@type='sector' and (@name='industry' or (exists(child::keyword[@final-energy='industry'])))]//
+               *[@type='subsector']/*[@type='technology']/energy-cost/text()</xPath>
+                        <comments/>
+                    </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+			 			 <supplyDemandQuery title="industry ghg cost by technology">
+                        <axis1 name="sector">technology</axis1>
+                        <axis2 name="Year">ghg-cost</axis2>
+                        <xPath buildList="true" dataName="ghg-cost" group="false" sumAll="false">*[@type='sector' and (@name='industry' or (exists(child::keyword[@final-energy='industry'])))]//
+               *[@type='subsector']/*[@type='technology']/ghg-cost/text()</xPath>
+                        <comments/>
+                    </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+                <supplyDemandQuery title="elec prices by sector">
+                    <axis1 name="fuel">sector</axis1>
+                    <axis2 name="Year">cost</axis2>
+                    <xPath buildList="true" dataName="price" group="false" sumAll="false">*[@type='sector' and (@name='electricity' or @name='base load generation' or 
+               @name='intermediate generation' or @name='subpeak generation' or @name='peak generation' or @name='elect_td_bld' or @name='elect_td_ind'
+               or @name='elect_td_trn')]/cost/text()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+                    <supplyDemandQuery title="industry cogeneration by fuel">
+                        <axis1 name="technology">technology</axis1>
+                        <axis2 name="Year">physical-output[@vintage]</axis2>
+                        <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector']//*[@type='technology']/secondary-output[@name='electricity' and @type='output']/
+               physical-output/node()</xPath>
+                        <comments/>
+                    </supplyDemandQuery>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>
+        <demographicsQuery title="population by region">
+            <axis1 name="region">region</axis1>
+            <axis2 name="Year">populationMiniCAM</axis2>
+            <xPath buildList="true" dataName="total-population" group="false" sumAll="false">demographics/populationMiniCAM/total-population/node()</xPath>
+            <comments/>
+        </demographicsQuery>
+    </aQuery>
+    
+    
+ <aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>   
+    
+                <supplyDemandQuery title="elec gen costs by tech">
+                    <axis1 name="technology">technology</axis1>
+                    <axis2 name="Year">cost</axis2>
+                    <xPath buildList="true" dataName="cost" group="false" sumAll="false">*[@type='sector' and (@name='electricity' or @name='base load generation' or 
+               @name='intermediate generation' or @name='subpeak generation' or @name='peak generation' or @name='elect_td_bld')]//*[@type='subsector']//
+              *[@type='technology' and not(@name='elect_td_bld')]/cost/text()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+    </aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+
+        <gdpQueryBuilder title="GDP MER by region">
+            <axis1 name="region">region</axis1>
+            <axis2 name="Year">nationalAccount[@year]</axis2>
+            <xPath buildList="true" dataName="gdp-mer" group="false" sumAll="false">nationalAccount/account[@name = 'GDP']/node()</xPath>
+            <comments/>
+        </gdpQueryBuilder>
+</aQuery>
+
+<aQuery>
+<region name="USA" />
+<region name="AL"/>
+<region name="AK"/>
+<region name="AZ"/>
+<region name="AR"/>
+<region name="CA"/>
+<region name="CO"/>
+<region name="CT"/>
+<region name="DE"/>
+<region name="DC"/>
+<region name="FL"/>
+<region name="GA"/>
+<region name="HI"/>
+<region name="ID"/>
+<region name="IL"/>
+<region name="IN"/>
+<region name="IA"/>
+<region name="KS"/>
+<region name="KY"/>
+<region name="LA"/>
+<region name="ME"/>
+<region name="MD"/>
+<region name="MA"/>
+<region name="MI"/>
+<region name="MN"/>
+<region name="MS"/>
+<region name="MO"/>
+<region name="MT"/>
+<region name="NE"/>
+<region name="NV"/>
+<region name="NH"/>
+<region name="NJ"/>
+<region name="NM"/>
+<region name="NY"/>
+<region name="NC"/>
+<region name="ND"/>
+<region name="OH"/>
+<region name="OK"/>
+<region name="OR"/>
+<region name="PA"/>
+<region name="RI"/>
+<region name="SC"/>
+<region name="SD"/>
+<region name="TN"/>
+<region name="TX"/>
+<region name="UT"/>
+<region name="VT"/>
+<region name="VA"/>
+<region name="WA"/>
+<region name="WV"/>
+<region name="WI"/>
+<region name="WY"/>
+<region name="California grid"/>
+<region name="Central East grid"/>
+<region name="Central Northeast grid"/>
+<region name="Central Northwest grid"/>
+<region name="Central Southwest grid"/>
+<region name="Florida grid"/>
+<region name="Mid-Atlantic grid"/>
+<region name="New England grid"/>
+<region name="New York grid"/>
+<region name="Northwest grid"/>
+<region name="Southeast grid"/>
+<region name="Southwest grid"/>
+<region name="Texas grid"/>
+<region name="Alaska grid"/>
+<region name="Hawaii grid"/>   
+
+		<marketQuery title="CO2 prices">
+            <axis1 name="market">market</axis1>
+            <axis2 name="Year">market</axis2>
+            <xPath buildList="true" dataName="price" group="false" sumAll="false">Marketplace/market[true() and contains(@name,'CO2')]/price/node()</xPath>
+            <comments/>
+        </marketQuery>
+</aQuery>
+
+      <aQuery>
+        	<region name="AK"/>
+        	<region name="AL"/>
+        	<region name="AR"/>
+        	<region name="AZ"/>
+        	<region name="CA"/>
+        	<region name="CO"/>
+        	<region name="CT"/>
+        	<region name="DC"/>
+        	<region name="DE"/>
+        	<region name="FL"/>
+        	<region name="GA"/>
+        	<region name="HI"/>
+        	<region name="IA"/>
+        	<region name="ID"/>
+        	<region name="IL"/>
+        	<region name="IN"/>
+        	<region name="KS"/>
+        	<region name="KY"/>
+        	<region name="LA"/>
+        	<region name="MA"/>
+        	<region name="MD"/>
+        	<region name="ME"/>
+        	<region name="MI"/>
+        	<region name="MN"/>
+        	<region name="MO"/>
+        	<region name="MS"/>
+        	<region name="MT"/>
+        	<region name="NC"/>
+        	<region name="ND"/>
+        	<region name="NE"/>
+        	<region name="NH"/>
+        	<region name="NJ"/>
+        	<region name="NM"/>
+        	<region name="NV"/>
+        	<region name="NY"/>
+        	<region name="OH"/>
+        	<region name="OK"/>
+        	<region name="OR"/>
+        	<region name="PA"/>
+        	<region name="RI"/>
+        	<region name="SC"/>
+        	<region name="SD"/>
+        	<region name="TN"/>
+        	<region name="TX"/>
+        	<region name="UT"/>
+        	<region name="VA"/>
+        	<region name="VT"/>
+        	<region name="WA"/>
+        	<region name="WI"/>
+        	<region name="WV"/>
+        	<region name="WY"/>
+      
+<supplyDemandQuery title="refined liquids production by subsector">
+    <axis1 name="subsector">subsector</axis1>
+    <axis2 name="Year">physical-output[@vintage]</axis2>
+    <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and 
+               (@name='oil refining' or @name='biomass liquids' or @name='gas to liquids' or @name='coal to liquids')]/
+               *[@type='subsector']//
+               output-primary[@type='output' (:collapse:)]/physical-output/node()</xPath>
+    <comments/>
+</supplyDemandQuery>
+
+      
+      </aQuery>
+      
+        <aQuery>
+        <region name="USA"/>
+        <region name="AK"/>
+        <region name="AL"/>
+        <region name="AR"/>
+        <region name="AZ"/>
+        <region name="CA"/>
+        <region name="CO"/>
+        <region name="CT"/>
+        <region name="DC"/>
+        <region name="DE"/>
+        <region name="FL"/>
+        <region name="GA"/>
+        <region name="HI"/>
+        <region name="IA"/>
+        <region name="ID"/>
+        <region name="IL"/>
+        <region name="IN"/>
+        <region name="KS"/>
+        <region name="KY"/>
+        <region name="LA"/>
+        <region name="MA"/>
+        <region name="MD"/>
+        <region name="ME"/>
+        <region name="MI"/>
+        <region name="MN"/>
+        <region name="MO"/>
+        <region name="MS"/>
+        <region name="MT"/>
+        <region name="NC"/>
+        <region name="ND"/>
+        <region name="NE"/>
+        <region name="NH"/>
+        <region name="NJ"/>
+        <region name="NM"/>
+        <region name="NV"/>
+        <region name="NY"/>
+        <region name="OH"/>
+        <region name="OK"/>
+        <region name="OR"/>
+        <region name="PA"/>
+        <region name="RI"/>
+        <region name="SC"/>
+        <region name="SD"/>
+        <region name="TN"/>
+        <region name="TX"/>
+        <region name="UT"/>
+        <region name="VA"/>
+        <region name="VT"/>
+        <region name="WA"/>
+        <region name="WI"/>
+        <region name="WV"/>
+        <region name="WY"/>
+        
+    
+                <supplyDemandQuery title="gas CCS outputs">
+                    <axis1 name="subsector">technology</axis1>
+                    <axis2 name="Year">physical-output[@vintage]</axis2>
+                    <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and contains(@name,'gas CCS')]/*[@type='subsector']/*[@type='technology']/*[@type='output']/physical-output/node()</xPath>
+                    <comments/>
+                </supplyDemandQuery>
+
+	 </aQuery>
+
+
+ <aQuery>
+        <region name="USA"/>
+        <region name="AK"/>
+        <region name="AL"/>
+        <region name="AR"/>
+        <region name="AZ"/>
+        <region name="CA"/>
+        <region name="CO"/>
+        <region name="CT"/>
+        <region name="DC"/>
+        <region name="DE"/>
+        <region name="FL"/>
+        <region name="GA"/>
+        <region name="HI"/>
+        <region name="IA"/>
+        <region name="ID"/>
+        <region name="IL"/>
+        <region name="IN"/>
+        <region name="KS"/>
+        <region name="KY"/>
+        <region name="LA"/>
+        <region name="MA"/>
+        <region name="MD"/>
+        <region name="ME"/>
+        <region name="MI"/>
+        <region name="MN"/>
+        <region name="MO"/>
+        <region name="MS"/>
+        <region name="MT"/>
+        <region name="NC"/>
+        <region name="ND"/>
+        <region name="NE"/>
+        <region name="NH"/>
+        <region name="NJ"/>
+        <region name="NM"/>
+        <region name="NV"/>
+        <region name="NY"/>
+        <region name="OH"/>
+        <region name="OK"/>
+        <region name="OR"/>
+        <region name="PA"/>
+        <region name="RI"/>
+        <region name="SC"/>
+        <region name="SD"/>
+        <region name="TN"/>
+        <region name="TX"/>
+        <region name="UT"/>
+        <region name="VA"/>
+        <region name="VT"/>
+        <region name="WA"/>
+        <region name="WI"/>
+        <region name="WV"/>
+        <region name="WY"/>
+        
+<emissionsQueryBuilder title="CO2 emissions by tech (nested subsector) (excluding resource production)">
+                <axis1 name="technology">technology</axis1>
+                <axis2 name="Year">emissions</axis2>
+                <xPath buildList="true" dataName="emissions" group="false" sumAll="false">*[@type = 'sector' ]/*[@type='subsector']/*[@type='subsector']/*[@type='technology']//
+            CO2/emissions/node()</xPath>
+                <comments/>
+            </emissionsQueryBuilder>
+            
+            	 </aQuery>
+            	 
+	<aQuery>
+        <region name="USA"/>
+        <region name="AK"/>
+        <region name="AL"/>
+        <region name="AR"/>
+        <region name="AZ"/>
+        <region name="CA"/>
+        <region name="CO"/>
+        <region name="CT"/>
+        <region name="DC"/>
+        <region name="DE"/>
+        <region name="FL"/>
+        <region name="GA"/>
+        <region name="HI"/>
+        <region name="IA"/>
+        <region name="ID"/>
+        <region name="IL"/>
+        <region name="IN"/>
+        <region name="KS"/>
+        <region name="KY"/>
+        <region name="LA"/>
+        <region name="MA"/>
+        <region name="MD"/>
+        <region name="ME"/>
+        <region name="MI"/>
+        <region name="MN"/>
+        <region name="MO"/>
+        <region name="MS"/>
+        <region name="MT"/>
+        <region name="NC"/>
+        <region name="ND"/>
+        <region name="NE"/>
+        <region name="NH"/>
+        <region name="NJ"/>
+        <region name="NM"/>
+        <region name="NV"/>
+        <region name="NY"/>
+        <region name="OH"/>
+        <region name="OK"/>
+        <region name="OR"/>
+        <region name="PA"/>
+        <region name="RI"/>
+        <region name="SC"/>
+        <region name="SD"/>
+        <region name="TN"/>
+        <region name="TX"/>
+        <region name="UT"/>
+        <region name="VA"/>
+        <region name="VT"/>
+        <region name="WA"/>
+        <region name="WI"/>
+        <region name="WV"/>
+        <region name="WY"/>
+ <emissionsQueryBuilder title="CO2 emissions by sector (excluding resource production)">
+                <axis1 name="sector">sector</axis1>
+                <axis2 name="Year">emissions</axis2>
+                <xPath buildList="true" dataName="emissions" group="false" sumAll="false">*[@type='sector']//CO2/emissions/node()</xPath>
+                <comments/>
+            </emissionsQueryBuilder>
+            
+    	 </aQuery>
+    	 
+	<aQuery>
+        <region name="USA"/>
+        <region name="AK"/>
+        <region name="AL"/>
+        <region name="AR"/>
+        <region name="AZ"/>
+        <region name="CA"/>
+        <region name="CO"/>
+        <region name="CT"/>
+        <region name="DC"/>
+        <region name="DE"/>
+        <region name="FL"/>
+        <region name="GA"/>
+        <region name="HI"/>
+        <region name="IA"/>
+        <region name="ID"/>
+        <region name="IL"/>
+        <region name="IN"/>
+        <region name="KS"/>
+        <region name="KY"/>
+        <region name="LA"/>
+        <region name="MA"/>
+        <region name="MD"/>
+        <region name="ME"/>
+        <region name="MI"/>
+        <region name="MN"/>
+        <region name="MO"/>
+        <region name="MS"/>
+        <region name="MT"/>
+        <region name="NC"/>
+        <region name="ND"/>
+        <region name="NE"/>
+        <region name="NH"/>
+        <region name="NJ"/>
+        <region name="NM"/>
+        <region name="NV"/>
+        <region name="NY"/>
+        <region name="OH"/>
+        <region name="OK"/>
+        <region name="OR"/>
+        <region name="PA"/>
+        <region name="RI"/>
+        <region name="SC"/>
+        <region name="SD"/>
+        <region name="TN"/>
+        <region name="TX"/>
+        <region name="UT"/>
+        <region name="VA"/>
+        <region name="VT"/>
+        <region name="WA"/>
+        <region name="WI"/>
+        <region name="WV"/>
+        <region name="WY"/>
+<supplyDemandQuery title="transport service output by tech (new)">
+<axis1 name="technology">technology</axis1>
+<axis2 name="Year">physical-output[@vintage]</axis2>
+<xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector' and (@name='transportation' or (exists(child::keyword[@final-energy='transportation'])))]/ *[@type='subsector']/*[@type='technology']/*[@type='output' (:collapse:) and not (@name='CAFEcredit')]/ physical-output[@vintage=parent::*/parent::*/@year]/node()</xPath>
+<comments/>
+</supplyDemandQuery>
+            
+    	 </aQuery>    
+ <aQuery>
+        <region name="USA"/>
+        <region name="AK"/>
+        <region name="AL"/>
+        <region name="AR"/>
+        <region name="AZ"/>
+        <region name="CA"/>
+        <region name="CO"/>
+        <region name="CT"/>
+        <region name="DC"/>
+        <region name="DE"/>
+        <region name="FL"/>
+        <region name="GA"/>
+        <region name="HI"/>
+        <region name="IA"/>
+        <region name="ID"/>
+        <region name="IL"/>
+        <region name="IN"/>
+        <region name="KS"/>
+        <region name="KY"/>
+        <region name="LA"/>
+        <region name="MA"/>
+        <region name="MD"/>
+        <region name="ME"/>
+        <region name="MI"/>
+        <region name="MN"/>
+        <region name="MO"/>
+        <region name="MS"/>
+        <region name="MT"/>
+        <region name="NC"/>
+        <region name="ND"/>
+        <region name="NE"/>
+        <region name="NH"/>
+        <region name="NJ"/>
+        <region name="NM"/>
+        <region name="NV"/>
+        <region name="NY"/>
+        <region name="OH"/>
+        <region name="OK"/>
+        <region name="OR"/>
+        <region name="PA"/>
+        <region name="RI"/>
+        <region name="SC"/>
+        <region name="SD"/>
+        <region name="TN"/>
+        <region name="TX"/>
+        <region name="UT"/>
+        <region name="VA"/>
+        <region name="VT"/>
+        <region name="WA"/>
+        <region name="WI"/>
+        <region name="WV"/>
+        <region name="WY"/>
+        
+<supplyDemandQuery title="outputs by tech">
+    <axis1 name="technology">technology[@name]</axis1>
+    <axis2 name="Year">physical-output[@vintage]</axis2>
+    <xPath buildList="true" dataName="output" group="false" sumAll="false">*[@type='sector']/*[@type='subsector']/*[@type='technology']/*[@type='output']/physical-output/node()</xPath>
+    <comments/>
+</supplyDemandQuery>
+            
+            	 </aQuery>    	 	 
+            
+</queries>

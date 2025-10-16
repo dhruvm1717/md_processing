@@ -1,0 +1,28 @@
+EIA,GCAM
+Conventional Steam Coal,Coal
+Petroleum Liquids,Oil
+Landfill Gas,Gas
+All Other,Other
+Batteries,Storage
+Conventional Hydroelectric,Hydroelectric
+Flywheels,Storage
+Natural Gas Fired Combined Cycle,Gas
+Natural Gas Fired Combustion Turbine,Gas
+Natural Gas Internal Combustion Engine,Gas
+Onshore Wind Turbine,Wind
+Solar Photovoltaic,Solar
+Natural Gas with Compressed Air Storage,Gas
+Natural Gas Steam Turbine,Gas
+Other Gases,Other Gases
+Wood/Wood Waste Biomass,Wood and Wood Derived Fuels
+Other Waste Biomass,Other Biomass
+Hydroelectric Pumped Storage,Hydroelectric
+Solar Thermal without Energy Storage,Solar
+Solar Thermal with Energy Storage,Solar
+Other Natural Gas,Gas
+Geothermal,Geothermal
+Petroleum Coke,Oil
+Municipal Solid Waste,Other Biomass
+Nuclear,Nuclear
+Coal Integrated Gasification Combined Cycle,Coal
+Offshore Wind Turbine,Wind

@@ -1,0 +1,22 @@
+# Ignore these
+
+## the contents of data-containing folders:
+figures/*
+dbs/*
+plots/*
+outputs/*
+
+### exceptions:
+!*/.gitkeep
+
+## personalized files
+.RData
+.Rproj.user
+.Rhistory
+.Ruserdata
+QC*
+
+## large files
+*.Rds
+*.xlsx
+

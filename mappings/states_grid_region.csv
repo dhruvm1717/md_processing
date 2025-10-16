@@ -1,0 +1,58 @@
+# File: states_rps_region.csv,
+# Title: State and RPS region map,
+# Units: NA,
+# Source: GCAM,
+# Column types: cc,
+# ----------,
+state,grid_region
+AK,Alaska grid
+MI,Central East grid
+OH,Central East grid
+IN,Central East grid
+KY,Central East grid
+WV,Central East grid
+IL,Central Northeast grid
+MO,Central Northeast grid
+WI,Central Northeast grid
+IA,Central Northeast grid
+MN,Central Northeast grid
+ND,Central Northeast grid
+NE,Central Northeast grid
+SD,Central Northeast grid
+KS,Central Northeast grid
+OK,Central Northeast grid
+FL,Florida grid
+HI,Hawaii grid
+DC,Mid-Atlantic grid
+DE,Mid-Atlantic grid
+MD,Mid-Atlantic grid
+NJ,Mid-Atlantic grid
+PA,Mid-Atlantic grid
+CT,Mid-Atlantic grid
+MA,Mid-Atlantic grid
+ME,Mid-Atlantic grid
+NH,Mid-Atlantic grid
+RI,Mid-Atlantic grid
+VT,Mid-Atlantic grid
+NY,New York grid
+NC,Southeast grid
+AL,Southeast grid
+AR,Southeast grid
+GA,Southeast grid
+LA,Southeast grid
+MS,Southeast grid
+SC,Southeast grid
+TN,Southeast grid
+VA,Southeast grid
+CA,California grid
+MT,Northwest grid
+NV,Northwest grid
+OR,Northwest grid
+WA,Northwest grid
+ID,Northwest grid
+UT,Northwest grid
+AZ,Southwest grid
+CO,Southwest grid
+NM,Southwest grid
+WY,Southwest grid
+TX,Texas grid
